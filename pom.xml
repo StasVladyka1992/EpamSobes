@@ -13,8 +13,12 @@
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-compiler-plugin</artifactId>
 				<configuration>
-					<source>12</source>
-					<target>12</target>
+					<source>21</source>
+					<target>21</target>
+					<excludes>
+						<!-- пример JPMS собирается отдельно: src/main/java/classes/modules/run.sh -->
+						<exclude>classes/modules/**</exclude>
+					</excludes>
 				</configuration>
 			</plugin>
 		</plugins>

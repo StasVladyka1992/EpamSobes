@@ -1,4 +1,4 @@
-package interface_pkg;
+package classes.interface_pkg;
 
 public class Human implements Behavior{
     @Override

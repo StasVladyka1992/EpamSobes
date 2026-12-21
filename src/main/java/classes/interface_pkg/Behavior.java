@@ -1,4 +1,4 @@
-package interface_pkg;
+package classes.interface_pkg;
 
 //Отличие интерфейсов от классов - https://javarush.ru/groups/posts/1981-dlja-chego-v-java-nuzhnih-interfeysih
 //Отличие static методов vs default - https://stackoverflow.com/questions/27833168/difference-between-static-and-default-methods-in-interface
