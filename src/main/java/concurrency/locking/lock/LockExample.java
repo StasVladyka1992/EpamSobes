@@ -7,11 +7,11 @@ import java.util.concurrent.locks.ReentrantLock;
 /* TODO LOCKS
  * В качестве альтернативы блоку synchronized можно использовать Lock API
  * Плюсы:
-        * 1) we can have Lock API's lock() and unlock() operation in separate methods. if the lock isn't available a thread gets blocked until the lock is released
+ * 1) we can have Lock API's lock() and unlock() operation in separate methods. if the lock isn't available a thread gets blocked until the lock is released
  * 2) we can achieve fairness within the Lock APIs by specifying the fairness property. It makes sure that longest waiting thread is given access to the lock
  * 3) the Lock API provides tryLock() method. The thread acquires lock only if it's available and not held by any other thread.
-        * With synchronized a thread gets blocked if it can't get an access to the synchronized block.
-        * 4) the Lock API provides a method lockInterruptibly() which can be used to interrupt the thread when it's waiting for the lock. With synchronized it can't be
+      With synchronized a thread gets blocked if it can't get an access to the synchronized block.
+ * 4) the Lock API provides a method lockInterruptibly() which can be used to interrupt the thread when it's waiting for the lock. With synchronized it can't be
  *
          * При использовании Lock всегда надо unlock указывать в finally, чтобы избежать DeadLock
  * Lock lock = ...;
@@ -26,7 +26,6 @@ import java.util.concurrent.locks.ReentrantLock;
 * ReentrantLock - стандартная реализация Lock интерфейса (самая используемая)
 * ReentrantReadWriteLock - реализация ReadWriteLock интерфейса.
 * StampedLock - новая реализация, возвращющая long, который может быть, например,  в последствии переиспользован для того
-
  *  чтобы перейти с более оптимистичной группировки на более пессимистичную
  *	1) создаем сначала ReadWriteLock lock = new ReentrantReadWriteLock();
  * 	2) выбираем нужный Lock, например  Lock writeLock = lock.writeLock();

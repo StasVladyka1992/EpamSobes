@@ -1,4 +1,4 @@
-package module_pkg;
+package classes.modules;
 
 public class ModuleConfigTheory {
 	/*
