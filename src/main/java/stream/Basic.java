@@ -19,8 +19,8 @@ import java.util.stream.Stream;
 public class Basic {
 	//TODO https://www.youtube.com/watch?v=gTdXjRif_yo
 	//методы для работы с потоками:
-	//1) конвейерные - возвращают поток.
-	//2) терминальные - возвращают другой объект, OptionalExamples, коллекции, примитивы, коллекции
+	//1) конвейерные (intermediate/pipeline) operations - возвращают поток.
+	//2) терминальные(terminal) operations - возвращают другой объект, OptionalExamples, коллекции, примитивы, коллекции
 
 	//Функциональные интерфейсы:
 	//https://metanit.com/java/tutorial/9.3.php

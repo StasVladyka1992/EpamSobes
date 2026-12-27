@@ -8,8 +8,8 @@ import java.util.PriorityQueue;
 
 /*
 https://stackoverflow.com/questions/47420638/time-complexity-of-java-priorityqueue-heap-insertion-of-n-elements.
-Stack - наследник Vector, а значит синхронизированный, как и Vector. https://docs.oracle.com/javase/7/docs/api/java/util/Stack.html
-Vector - обычный список, но с синхронизацией на каждый метод метод https://www.geeksforgeeks.org/java-util-vector-class-java/
+Stack - наследник Vector, а значит синхронизированный, как и Vector. https://docs.oracle.com/javase/7/docs/api/java/util/Stack.html - ArrayDeque
+Vector - обычный список, но с синхронизацией на каждый метод метод https://www.geeksforgeeks.org/java-util-vector-class-java/ - CopyOnWriteList
 HashTable - синхронизированный hashmap
 
 Отличия между heap и binary-search-tree.
@@ -23,7 +23,7 @@ HashTable - синхронизированный hashmap
 Кратко: Если количество элементов больше 8 в одном бакете - сбалансированное дерево. А до этого LinkedList
 
 
-Concurrent modification exception:
+TODO Concurrent modification exception:
 
 Внутри ArrayList (и большинства коллекций) есть счётчик modCount — количество структурных модификаций (добавление, удаление, очистка...).
 Когда вы создаёте итератор (а for-each неявно его создаёт), итератор запоминает текущее значение modCount в своём поле expectedModCount.
@@ -36,8 +36,6 @@ list.remove() увеличивает modCount, но не обновляет expe
 Как правильно удалять элементы:
 - Способ 1: Явный Iterator с iterator.remove()
 - Способ 2: Collection.removeIf() (Java 8+)
-
-
  */
 public class Theory {
 	public static void main(String[] args) {
